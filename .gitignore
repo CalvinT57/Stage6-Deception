@@ -4,4 +4,13 @@ __pycache__/
 .env
 .vscode/
 output/*
-!output/.gitkeep
+!output/.gitkeep.venv/
+__pycache__/
+*.pyc
+replay/raw/
+replay/derived/
+evidence/private/
+*.tar.gz
+*.tar.zst
+.pytest_cache/
+**/__pycache__/
