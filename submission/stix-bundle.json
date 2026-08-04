@@ -1,0 +1,441 @@
+{
+  "id": "bundle--881a231b-6a9c-5a17-ae51-6c340ca2e0ed",
+  "objects": [
+    {
+      "created": "2026-07-01T00:00:00.000Z",
+      "description": "Observed in 1932 normalized replay events. This is context, not actor attribution.",
+      "id": "indicator--590a37bb-ca74-565e-af2c-44b4215c0909",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-07-01T00:00:00.000Z",
+      "name": "Observed honeypot source 192.0.2.94",
+      "pattern": "[ipv4-addr:value = '192.0.2.94']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-07-01T00:00:00.000Z"
+    },
+    {
+      "created": "2026-07-01T00:00:00.000Z",
+      "description": "Observed in 1200 normalized replay events. This is context, not actor attribution.",
+      "id": "indicator--d084d15f-0f1d-520f-9925-e86435b02cfb",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-07-01T00:00:00.000Z",
+      "name": "Observed honeypot source 203.0.113.237",
+      "pattern": "[ipv4-addr:value = '203.0.113.237']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-07-01T00:00:00.000Z"
+    },
+    {
+      "created": "2026-07-01T00:00:00.000Z",
+      "description": "Observed in 1160 normalized replay events. This is context, not actor attribution.",
+      "id": "indicator--73fb352a-34bd-5ed7-b8a1-e22b68ad919c",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-07-01T00:00:00.000Z",
+      "name": "Observed honeypot source 203.0.113.182",
+      "pattern": "[ipv4-addr:value = '203.0.113.182']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-07-01T00:00:00.000Z"
+    },
+    {
+      "created": "2026-07-01T00:00:00.000Z",
+      "description": "Observed in 1144 normalized replay events. This is context, not actor attribution.",
+      "id": "indicator--8cf6d965-65b7-5e21-87e4-3acbae9bab4e",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-07-01T00:00:00.000Z",
+      "name": "Observed honeypot source 203.0.113.131",
+      "pattern": "[ipv4-addr:value = '203.0.113.131']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-07-01T00:00:00.000Z"
+    },
+    {
+      "created": "2026-07-01T00:00:00.000Z",
+      "description": "Observed in 1144 normalized replay events. This is context, not actor attribution.",
+      "id": "indicator--b54accbd-84b9-5bfd-a54a-0982da261bbe",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-07-01T00:00:00.000Z",
+      "name": "Observed honeypot source 203.0.113.218",
+      "pattern": "[ipv4-addr:value = '203.0.113.218']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-07-01T00:00:00.000Z"
+    },
+    {
+      "created": "2026-07-01T00:00:00.000Z",
+      "description": "Observed in 1136 normalized replay events. This is context, not actor attribution.",
+      "id": "indicator--572fbf91-8cf4-5a27-a103-927a3fd81c5a",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-07-01T00:00:00.000Z",
+      "name": "Observed honeypot source 203.0.113.161",
+      "pattern": "[ipv4-addr:value = '203.0.113.161']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-07-01T00:00:00.000Z"
+    },
+    {
+      "created": "2026-07-01T00:00:00.000Z",
+      "description": "Observed in 1136 normalized replay events. This is context, not actor attribution.",
+      "id": "indicator--d2567651-fb1a-54bc-9c31-0ebeeeb5d5da",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-07-01T00:00:00.000Z",
+      "name": "Observed honeypot source 203.0.113.179",
+      "pattern": "[ipv4-addr:value = '203.0.113.179']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-07-01T00:00:00.000Z"
+    },
+    {
+      "created": "2026-07-01T00:00:00.000Z",
+      "description": "Observed in 1120 normalized replay events. This is context, not actor attribution.",
+      "id": "indicator--19a62b04-1aa4-5504-be59-9ad1a3fda745",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-07-01T00:00:00.000Z",
+      "name": "Observed honeypot source 203.0.113.5",
+      "pattern": "[ipv4-addr:value = '203.0.113.5']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-07-01T00:00:00.000Z"
+    },
+    {
+      "created": "2026-07-01T00:00:00.000Z",
+      "description": "Observed in 1120 normalized replay events. This is context, not actor attribution.",
+      "id": "indicator--154092a7-bb97-5c73-bdba-8a982a54dfb5",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-07-01T00:00:00.000Z",
+      "name": "Observed honeypot source 203.0.113.232",
+      "pattern": "[ipv4-addr:value = '203.0.113.232']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-07-01T00:00:00.000Z"
+    },
+    {
+      "created": "2026-07-01T00:00:00.000Z",
+      "description": "Observed in 1112 normalized replay events. This is context, not actor attribution.",
+      "id": "indicator--b115c2d3-79d2-5946-aba2-e5d2ff5fcede",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-07-01T00:00:00.000Z",
+      "name": "Observed honeypot source 203.0.113.243",
+      "pattern": "[ipv4-addr:value = '203.0.113.243']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-07-01T00:00:00.000Z"
+    },
+    {
+      "created": "2026-07-01T00:00:00.000Z",
+      "description": "Observed in 1112 normalized replay events. This is context, not actor attribution.",
+      "id": "indicator--17bf77b1-2b8f-57fb-848a-46300b2a8b57",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-07-01T00:00:00.000Z",
+      "name": "Observed honeypot source 203.0.113.36",
+      "pattern": "[ipv4-addr:value = '203.0.113.36']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-07-01T00:00:00.000Z"
+    },
+    {
+      "created": "2026-07-01T00:00:00.000Z",
+      "description": "Observed in 1108 normalized replay events. This is context, not actor attribution.",
+      "id": "indicator--7fbc5a75-6b26-5d3e-a053-4cd8b150f42c",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-07-01T00:00:00.000Z",
+      "name": "Observed honeypot source 203.0.113.46",
+      "pattern": "[ipv4-addr:value = '203.0.113.46']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-07-01T00:00:00.000Z"
+    },
+    {
+      "created": "2026-07-01T00:00:00.000Z",
+      "description": "Observed in 1096 normalized replay events. This is context, not actor attribution.",
+      "id": "indicator--2878f9e8-a111-5ae3-915c-00847c19caca",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-07-01T00:00:00.000Z",
+      "name": "Observed honeypot source 203.0.113.6",
+      "pattern": "[ipv4-addr:value = '203.0.113.6']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-07-01T00:00:00.000Z"
+    },
+    {
+      "created": "2026-07-01T00:00:00.000Z",
+      "description": "Observed in 1092 normalized replay events. This is context, not actor attribution.",
+      "id": "indicator--a18d429e-cc37-579f-b0c7-001279f6f931",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-07-01T00:00:00.000Z",
+      "name": "Observed honeypot source 203.0.113.43",
+      "pattern": "[ipv4-addr:value = '203.0.113.43']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-07-01T00:00:00.000Z"
+    },
+    {
+      "created": "2026-07-01T00:00:00.000Z",
+      "description": "Observed in 1088 normalized replay events. This is context, not actor attribution.",
+      "id": "indicator--9a1a8999-9d2c-56f6-bc65-51459ea1b412",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-07-01T00:00:00.000Z",
+      "name": "Observed honeypot source 203.0.113.153",
+      "pattern": "[ipv4-addr:value = '203.0.113.153']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-07-01T00:00:00.000Z"
+    },
+    {
+      "created": "2026-07-01T00:00:00.000Z",
+      "description": "Observed in 1088 normalized replay events. This is context, not actor attribution.",
+      "id": "indicator--ae413122-cd14-525a-bea3-02f99b379352",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-07-01T00:00:00.000Z",
+      "name": "Observed honeypot source 203.0.113.30",
+      "pattern": "[ipv4-addr:value = '203.0.113.30']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-07-01T00:00:00.000Z"
+    },
+    {
+      "created": "2026-07-01T00:00:00.000Z",
+      "description": "Observed in 1084 normalized replay events. This is context, not actor attribution.",
+      "id": "indicator--1852bfa7-e355-56c3-8666-b40564744882",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-07-01T00:00:00.000Z",
+      "name": "Observed honeypot source 203.0.113.8",
+      "pattern": "[ipv4-addr:value = '203.0.113.8']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-07-01T00:00:00.000Z"
+    },
+    {
+      "created": "2026-07-01T00:00:00.000Z",
+      "description": "Observed in 1084 normalized replay events. This is context, not actor attribution.",
+      "id": "indicator--11b7ffcb-5e47-50d9-ba91-c541220ada30",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-07-01T00:00:00.000Z",
+      "name": "Observed honeypot source 203.0.113.151",
+      "pattern": "[ipv4-addr:value = '203.0.113.151']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-07-01T00:00:00.000Z"
+    },
+    {
+      "created": "2026-07-01T00:00:00.000Z",
+      "description": "Observed in 1084 normalized replay events. This is context, not actor attribution.",
+      "id": "indicator--cd319e3d-be11-5fbe-aea3-8e7c698d84a1",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-07-01T00:00:00.000Z",
+      "name": "Observed honeypot source 203.0.113.86",
+      "pattern": "[ipv4-addr:value = '203.0.113.86']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-07-01T00:00:00.000Z"
+    },
+    {
+      "created": "2026-07-01T00:00:00.000Z",
+      "description": "Observed in 1084 normalized replay events. This is context, not actor attribution.",
+      "id": "indicator--7290485d-e74b-528a-bf08-fb6f0c96018d",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-07-01T00:00:00.000Z",
+      "name": "Observed honeypot source 203.0.113.206",
+      "pattern": "[ipv4-addr:value = '203.0.113.206']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-07-01T00:00:00.000Z"
+    },
+    {
+      "created": "2026-07-01T00:00:00.000Z",
+      "description": "Observed in 1080 normalized replay events. This is context, not actor attribution.",
+      "id": "indicator--91188f18-9c78-5508-85c8-ecbbcf81fade",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-07-01T00:00:00.000Z",
+      "name": "Observed honeypot source 203.0.113.20",
+      "pattern": "[ipv4-addr:value = '203.0.113.20']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-07-01T00:00:00.000Z"
+    },
+    {
+      "created": "2026-07-01T00:00:00.000Z",
+      "description": "Observed in 1080 normalized replay events. This is context, not actor attribution.",
+      "id": "indicator--737d6d1f-a261-5a7e-8d60-ebe396108ded",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-07-01T00:00:00.000Z",
+      "name": "Observed honeypot source 203.0.113.66",
+      "pattern": "[ipv4-addr:value = '203.0.113.66']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-07-01T00:00:00.000Z"
+    },
+    {
+      "created": "2026-07-01T00:00:00.000Z",
+      "description": "Observed in 1080 normalized replay events. This is context, not actor attribution.",
+      "id": "indicator--04733d9a-89e1-5d24-80aa-d3beecb24c74",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-07-01T00:00:00.000Z",
+      "name": "Observed honeypot source 203.0.113.191",
+      "pattern": "[ipv4-addr:value = '203.0.113.191']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-07-01T00:00:00.000Z"
+    },
+    {
+      "created": "2026-07-01T00:00:00.000Z",
+      "description": "Observed in 1080 normalized replay events. This is context, not actor attribution.",
+      "id": "indicator--cff3590d-5cf1-5b71-9fa7-ce863795fe58",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-07-01T00:00:00.000Z",
+      "name": "Observed honeypot source 203.0.113.149",
+      "pattern": "[ipv4-addr:value = '203.0.113.149']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-07-01T00:00:00.000Z"
+    },
+    {
+      "created": "2026-07-01T00:00:00.000Z",
+      "description": "Observed in 1080 normalized replay events. This is context, not actor attribution.",
+      "id": "indicator--19c52012-1e4e-54e1-a650-edb5e8dc38c8",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-07-01T00:00:00.000Z",
+      "name": "Observed honeypot source 203.0.113.221",
+      "pattern": "[ipv4-addr:value = '203.0.113.221']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-07-01T00:00:00.000Z"
+    },
+    {
+      "created": "2026-07-01T00:00:00.000Z",
+      "description": "Observed in 74 normalized replay events.",
+      "id": "indicator--795a43c4-fc15-512a-a0a7-7db04bbb43cb",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-07-01T00:00:00.000Z",
+      "name": "Observed honeypot payload SHA-256",
+      "pattern": "[file:hashes.'SHA-256' = '6cac3bae3e6b9c949bfc114ff6d127cf141eefe4e8f544ce5261c5ef355008c8']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-07-01T00:00:00.000Z"
+    },
+    {
+      "created": "2026-07-01T00:00:00.000Z",
+      "description": "Observed in 73 normalized replay events.",
+      "id": "indicator--71f88dae-5f24-52e2-8727-3816a4c3b46d",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-07-01T00:00:00.000Z",
+      "name": "Observed honeypot payload SHA-256",
+      "pattern": "[file:hashes.'SHA-256' = '1c4d805ac897295e2b8ddd48ff43ed4175303c3c6a6e127620e23d61b003052b']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-07-01T00:00:00.000Z"
+    },
+    {
+      "created": "2026-07-01T00:00:00.000Z",
+      "description": "Observed in 73 normalized replay events.",
+      "id": "indicator--31de3297-99e3-58c4-a18c-e8475c8cfa0d",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-07-01T00:00:00.000Z",
+      "name": "Observed honeypot payload SHA-256",
+      "pattern": "[file:hashes.'SHA-256' = 'b11228a90c9cff6264d51b34c1bd9427175f258b04268926cccc709a3466647a']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-07-01T00:00:00.000Z"
+    },
+    {
+      "created": "2026-07-01T00:00:00.000Z",
+      "description": "Observed in 73 normalized replay events.",
+      "id": "indicator--74e4b415-2146-55cd-ad05-1ec9af98cebc",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-07-01T00:00:00.000Z",
+      "name": "Observed honeypot payload SHA-256",
+      "pattern": "[file:hashes.'SHA-256' = 'e1c27bf70abbabeb9ee71bffa8f9737b70361802170cbe39c11bbdc42875263f']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-07-01T00:00:00.000Z"
+    }
+  ],
+  "type": "bundle"
+}

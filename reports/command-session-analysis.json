@@ -1,0 +1,902 @@
+[
+  {
+    "actions": [
+      "connect",
+      "auth_success",
+      "payload_download"
+    ],
+    "commands": [],
+    "connection_id": "S-ed7d82-0000844",
+    "event_ids": [
+      "S-ed7d82-0000844-1",
+      "S-ed7d82-0000844-3",
+      "S-ed7d82-0000844-5"
+    ],
+    "payload_hashes": [
+      "6cac3bae3e6b9c949bfc114ff6d127cf141eefe4e8f544ce5261c5ef355008c8"
+    ],
+    "protocol": "ssh",
+    "raw_locators": [
+      {
+        "event_id": "S-ed7d82-0000844-1",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 3235
+      },
+      {
+        "event_id": "S-ed7d82-0000844-3",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 2429
+      },
+      {
+        "event_id": "S-ed7d82-0000844-5",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 202
+      }
+    ],
+    "source_ip": "198.51.100.155"
+  },
+  {
+    "actions": [
+      "connect",
+      "auth_success",
+      "payload_download"
+    ],
+    "commands": [],
+    "connection_id": "S-ed7d82-0000211",
+    "event_ids": [
+      "S-ed7d82-0000211-1",
+      "S-ed7d82-0000211-3",
+      "S-ed7d82-0000211-5"
+    ],
+    "payload_hashes": [
+      "e1c27bf70abbabeb9ee71bffa8f9737b70361802170cbe39c11bbdc42875263f"
+    ],
+    "protocol": "mqtt",
+    "raw_locators": [
+      {
+        "event_id": "S-ed7d82-0000211-1",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 1226
+      },
+      {
+        "event_id": "S-ed7d82-0000211-3",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 213
+      },
+      {
+        "event_id": "S-ed7d82-0000211-5",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 4648
+      }
+    ],
+    "source_ip": "198.51.100.155"
+  },
+  {
+    "actions": [
+      "client_banner",
+      "command",
+      "disconnect"
+    ],
+    "commands": [
+      "uname -a && id"
+    ],
+    "connection_id": "conn-c741bcc3c7c6",
+    "event_ids": [
+      "S-ed7d82-0000633-2",
+      "S-ed7d82-0000633-4",
+      "S-ed7d82-0000633-6"
+    ],
+    "payload_hashes": [],
+    "protocol": "telnet",
+    "raw_locators": [
+      {
+        "event_id": "S-ed7d82-0000633-2",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 2831
+      },
+      {
+        "event_id": "S-ed7d82-0000633-4",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 2946
+      },
+      {
+        "event_id": "S-ed7d82-0000633-6",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 507
+      }
+    ],
+    "source_ip": "198.51.100.87"
+  },
+  {
+    "actions": [
+      "connect",
+      "auth_success",
+      "payload_download"
+    ],
+    "commands": [],
+    "connection_id": "S-ed7d82-0000633",
+    "event_ids": [
+      "S-ed7d82-0000633-1",
+      "S-ed7d82-0000633-3",
+      "S-ed7d82-0000633-5"
+    ],
+    "payload_hashes": [
+      "b11228a90c9cff6264d51b34c1bd9427175f258b04268926cccc709a3466647a"
+    ],
+    "protocol": "telnet",
+    "raw_locators": [
+      {
+        "event_id": "S-ed7d82-0000633-1",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 662
+      },
+      {
+        "event_id": "S-ed7d82-0000633-3",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 2436
+      },
+      {
+        "event_id": "S-ed7d82-0000633-5",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 3330
+      }
+    ],
+    "source_ip": "198.51.100.87"
+  },
+  {
+    "actions": [
+      "client_banner",
+      "command",
+      "disconnect"
+    ],
+    "commands": [
+      "uname -a && id"
+    ],
+    "connection_id": "conn-e340c9335dfe",
+    "event_ids": [
+      "S-ed7d82-0001055-2",
+      "S-ed7d82-0001055-4",
+      "S-ed7d82-0001055-6"
+    ],
+    "payload_hashes": [],
+    "protocol": "mqtt",
+    "raw_locators": [
+      {
+        "event_id": "S-ed7d82-0001055-2",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 4308
+      },
+      {
+        "event_id": "S-ed7d82-0001055-4",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 1305
+      },
+      {
+        "event_id": "S-ed7d82-0001055-6",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 1575
+      }
+    ],
+    "source_ip": "198.51.100.160"
+  },
+  {
+    "actions": [
+      "client_banner",
+      "command",
+      "disconnect"
+    ],
+    "commands": [
+      "uname -a && id"
+    ],
+    "connection_id": "conn-4717d993a8b1",
+    "event_ids": [
+      "S-ed7d82-0000211-2",
+      "S-ed7d82-0000211-4",
+      "S-ed7d82-0000211-6"
+    ],
+    "payload_hashes": [],
+    "protocol": "mqtt",
+    "raw_locators": [
+      {
+        "event_id": "S-ed7d82-0000211-2",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 4601
+      },
+      {
+        "event_id": "S-ed7d82-0000211-4",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 4942
+      },
+      {
+        "event_id": "S-ed7d82-0000211-6",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 1426
+      }
+    ],
+    "source_ip": "198.51.100.155"
+  },
+  {
+    "actions": [
+      "client_banner",
+      "command",
+      "disconnect"
+    ],
+    "commands": [
+      "uname -a && id"
+    ],
+    "connection_id": "conn-81726a134a80",
+    "event_ids": [
+      "S-ed7d82-0000422-2",
+      "S-ed7d82-0000422-4",
+      "S-ed7d82-0000422-6"
+    ],
+    "payload_hashes": [],
+    "protocol": "http",
+    "raw_locators": [
+      {
+        "event_id": "S-ed7d82-0000422-2",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 1689
+      },
+      {
+        "event_id": "S-ed7d82-0000422-4",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 4972
+      },
+      {
+        "event_id": "S-ed7d82-0000422-6",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 3021
+      }
+    ],
+    "source_ip": "198.51.100.160"
+  },
+  {
+    "actions": [
+      "connect",
+      "auth_success",
+      "payload_download"
+    ],
+    "commands": [],
+    "connection_id": "S-ed7d82-0000422",
+    "event_ids": [
+      "S-ed7d82-0000422-1",
+      "S-ed7d82-0000422-3",
+      "S-ed7d82-0000422-5"
+    ],
+    "payload_hashes": [
+      "1c4d805ac897295e2b8ddd48ff43ed4175303c3c6a6e127620e23d61b003052b"
+    ],
+    "protocol": "http",
+    "raw_locators": [
+      {
+        "event_id": "S-ed7d82-0000422-1",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 1911
+      },
+      {
+        "event_id": "S-ed7d82-0000422-3",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 2677
+      },
+      {
+        "event_id": "S-ed7d82-0000422-5",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 3070
+      }
+    ],
+    "source_ip": "198.51.100.160"
+  },
+  {
+    "actions": [
+      "client_banner",
+      "command",
+      "disconnect"
+    ],
+    "commands": [
+      "uname -a && id"
+    ],
+    "connection_id": "conn-c372c7ea6e5c",
+    "event_ids": [
+      "S-ed7d82-0000844-2",
+      "S-ed7d82-0000844-4",
+      "S-ed7d82-0000844-6"
+    ],
+    "payload_hashes": [],
+    "protocol": "ssh",
+    "raw_locators": [
+      {
+        "event_id": "S-ed7d82-0000844-2",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 3086
+      },
+      {
+        "event_id": "S-ed7d82-0000844-4",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 4109
+      },
+      {
+        "event_id": "S-ed7d82-0000844-6",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 3409
+      }
+    ],
+    "source_ip": "198.51.100.155"
+  },
+  {
+    "actions": [
+      "connect",
+      "auth_success",
+      "payload_download"
+    ],
+    "commands": [],
+    "connection_id": "S-ed7d82-0001055",
+    "event_ids": [
+      "S-ed7d82-0001055-1",
+      "S-ed7d82-0001055-3",
+      "S-ed7d82-0001055-5"
+    ],
+    "payload_hashes": [
+      "e1c27bf70abbabeb9ee71bffa8f9737b70361802170cbe39c11bbdc42875263f"
+    ],
+    "protocol": "mqtt",
+    "raw_locators": [
+      {
+        "event_id": "S-ed7d82-0001055-1",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 3159
+      },
+      {
+        "event_id": "S-ed7d82-0001055-3",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 3334
+      },
+      {
+        "event_id": "S-ed7d82-0001055-5",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 3896
+      }
+    ],
+    "source_ip": "198.51.100.160"
+  },
+  {
+    "actions": [
+      "client_banner",
+      "command",
+      "disconnect"
+    ],
+    "commands": [
+      "uname -a && id"
+    ],
+    "connection_id": "conn-a3c6fc72b980",
+    "event_ids": [
+      "S-ed7d82-0001899-2",
+      "S-ed7d82-0001899-4",
+      "S-ed7d82-0001899-6"
+    ],
+    "payload_hashes": [],
+    "protocol": "mqtt",
+    "raw_locators": [
+      {
+        "event_id": "S-ed7d82-0001899-2",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 5531
+      },
+      {
+        "event_id": "S-ed7d82-0001899-4",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 8594
+      },
+      {
+        "event_id": "S-ed7d82-0001899-6",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 5045
+      }
+    ],
+    "source_ip": "198.51.100.87"
+  },
+  {
+    "actions": [
+      "client_banner",
+      "command",
+      "disconnect"
+    ],
+    "commands": [
+      "uname -a && id"
+    ],
+    "connection_id": "conn-c1b1c6f43325",
+    "event_ids": [
+      "S-ed7d82-0001688-2",
+      "S-ed7d82-0001688-4",
+      "S-ed7d82-0001688-6"
+    ],
+    "payload_hashes": [],
+    "protocol": "ssh",
+    "raw_locators": [
+      {
+        "event_id": "S-ed7d82-0001688-2",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 7179
+      },
+      {
+        "event_id": "S-ed7d82-0001688-4",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 7211
+      },
+      {
+        "event_id": "S-ed7d82-0001688-6",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 5094
+      }
+    ],
+    "source_ip": "198.51.100.160"
+  },
+  {
+    "actions": [
+      "connect",
+      "auth_success",
+      "payload_download"
+    ],
+    "commands": [],
+    "connection_id": "S-ed7d82-0001688",
+    "event_ids": [
+      "S-ed7d82-0001688-1",
+      "S-ed7d82-0001688-3",
+      "S-ed7d82-0001688-5"
+    ],
+    "payload_hashes": [
+      "6cac3bae3e6b9c949bfc114ff6d127cf141eefe4e8f544ce5261c5ef355008c8"
+    ],
+    "protocol": "ssh",
+    "raw_locators": [
+      {
+        "event_id": "S-ed7d82-0001688-1",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 5969
+      },
+      {
+        "event_id": "S-ed7d82-0001688-3",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 5096
+      },
+      {
+        "event_id": "S-ed7d82-0001688-5",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 7289
+      }
+    ],
+    "source_ip": "198.51.100.160"
+  },
+  {
+    "actions": [
+      "connect",
+      "auth_success",
+      "payload_download"
+    ],
+    "commands": [],
+    "connection_id": "S-ed7d82-0001266",
+    "event_ids": [
+      "S-ed7d82-0001266-1",
+      "S-ed7d82-0001266-3",
+      "S-ed7d82-0001266-5"
+    ],
+    "payload_hashes": [
+      "1c4d805ac897295e2b8ddd48ff43ed4175303c3c6a6e127620e23d61b003052b"
+    ],
+    "protocol": "http",
+    "raw_locators": [
+      {
+        "event_id": "S-ed7d82-0001266-1",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 8467
+      },
+      {
+        "event_id": "S-ed7d82-0001266-3",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 9364
+      },
+      {
+        "event_id": "S-ed7d82-0001266-5",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 5330
+      }
+    ],
+    "source_ip": "198.51.100.87"
+  },
+  {
+    "actions": [
+      "connect",
+      "auth_success",
+      "payload_download"
+    ],
+    "commands": [],
+    "connection_id": "S-ed7d82-0002110",
+    "event_ids": [
+      "S-ed7d82-0002110-1",
+      "S-ed7d82-0002110-3",
+      "S-ed7d82-0002110-5"
+    ],
+    "payload_hashes": [
+      "1c4d805ac897295e2b8ddd48ff43ed4175303c3c6a6e127620e23d61b003052b"
+    ],
+    "protocol": "http",
+    "raw_locators": [
+      {
+        "event_id": "S-ed7d82-0002110-1",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 5419
+      },
+      {
+        "event_id": "S-ed7d82-0002110-3",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 9895
+      },
+      {
+        "event_id": "S-ed7d82-0002110-5",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 7589
+      }
+    ],
+    "source_ip": "198.51.100.155"
+  },
+  {
+    "actions": [
+      "connect",
+      "auth_success",
+      "payload_download"
+    ],
+    "commands": [],
+    "connection_id": "S-ed7d82-0001899",
+    "event_ids": [
+      "S-ed7d82-0001899-1",
+      "S-ed7d82-0001899-3",
+      "S-ed7d82-0001899-5"
+    ],
+    "payload_hashes": [
+      "e1c27bf70abbabeb9ee71bffa8f9737b70361802170cbe39c11bbdc42875263f"
+    ],
+    "protocol": "mqtt",
+    "raw_locators": [
+      {
+        "event_id": "S-ed7d82-0001899-1",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 5749
+      },
+      {
+        "event_id": "S-ed7d82-0001899-3",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 6915
+      },
+      {
+        "event_id": "S-ed7d82-0001899-5",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 6289
+      }
+    ],
+    "source_ip": "198.51.100.87"
+  },
+  {
+    "actions": [
+      "client_banner",
+      "command",
+      "disconnect"
+    ],
+    "commands": [
+      "uname -a && id"
+    ],
+    "connection_id": "conn-6b1797e87f47",
+    "event_ids": [
+      "S-ed7d82-0001266-2",
+      "S-ed7d82-0001266-4",
+      "S-ed7d82-0001266-6"
+    ],
+    "payload_hashes": [],
+    "protocol": "http",
+    "raw_locators": [
+      {
+        "event_id": "S-ed7d82-0001266-2",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 6492
+      },
+      {
+        "event_id": "S-ed7d82-0001266-4",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 9942
+      },
+      {
+        "event_id": "S-ed7d82-0001266-6",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 5876
+      }
+    ],
+    "source_ip": "198.51.100.87"
+  },
+  {
+    "actions": [
+      "client_banner",
+      "command",
+      "disconnect"
+    ],
+    "commands": [
+      "uname -a && id"
+    ],
+    "connection_id": "conn-9fd0e81c9b7a",
+    "event_ids": [
+      "S-ed7d82-0001477-2",
+      "S-ed7d82-0001477-4",
+      "S-ed7d82-0001477-6"
+    ],
+    "payload_hashes": [],
+    "protocol": "telnet",
+    "raw_locators": [
+      {
+        "event_id": "S-ed7d82-0001477-2",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 7259
+      },
+      {
+        "event_id": "S-ed7d82-0001477-4",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 5932
+      },
+      {
+        "event_id": "S-ed7d82-0001477-6",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 6966
+      }
+    ],
+    "source_ip": "198.51.100.155"
+  },
+  {
+    "actions": [
+      "client_banner",
+      "command",
+      "disconnect"
+    ],
+    "commands": [
+      "uname -a && id"
+    ],
+    "connection_id": "conn-5e79f441e9ec",
+    "event_ids": [
+      "S-ed7d82-0002110-2",
+      "S-ed7d82-0002110-4",
+      "S-ed7d82-0002110-6"
+    ],
+    "payload_hashes": [],
+    "protocol": "http",
+    "raw_locators": [
+      {
+        "event_id": "S-ed7d82-0002110-2",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 8654
+      },
+      {
+        "event_id": "S-ed7d82-0002110-4",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 9541
+      },
+      {
+        "event_id": "S-ed7d82-0002110-6",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 6306
+      }
+    ],
+    "source_ip": "198.51.100.155"
+  },
+  {
+    "actions": [
+      "connect",
+      "auth_success",
+      "payload_download"
+    ],
+    "commands": [],
+    "connection_id": "S-ed7d82-0001477",
+    "event_ids": [
+      "S-ed7d82-0001477-1",
+      "S-ed7d82-0001477-3",
+      "S-ed7d82-0001477-5"
+    ],
+    "payload_hashes": [
+      "b11228a90c9cff6264d51b34c1bd9427175f258b04268926cccc709a3466647a"
+    ],
+    "protocol": "telnet",
+    "raw_locators": [
+      {
+        "event_id": "S-ed7d82-0001477-1",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 6735
+      },
+      {
+        "event_id": "S-ed7d82-0001477-3",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 7527
+      },
+      {
+        "event_id": "S-ed7d82-0001477-5",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 6825
+      }
+    ],
+    "source_ip": "198.51.100.155"
+  },
+  {
+    "actions": [
+      "client_banner",
+      "command",
+      "disconnect"
+    ],
+    "commands": [
+      "uname -a && id"
+    ],
+    "connection_id": "conn-a7ddfbbb2273",
+    "event_ids": [
+      "S-ed7d82-0002321-2",
+      "S-ed7d82-0002321-4",
+      "S-ed7d82-0002321-6"
+    ],
+    "payload_hashes": [],
+    "protocol": "telnet",
+    "raw_locators": [
+      {
+        "event_id": "S-ed7d82-0002321-2",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 7489
+      },
+      {
+        "event_id": "S-ed7d82-0002321-4",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 9841
+      },
+      {
+        "event_id": "S-ed7d82-0002321-6",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 6809
+      }
+    ],
+    "source_ip": "198.51.100.160"
+  },
+  {
+    "actions": [
+      "connect",
+      "auth_success",
+      "payload_download"
+    ],
+    "commands": [],
+    "connection_id": "S-ed7d82-0002321",
+    "event_ids": [
+      "S-ed7d82-0002321-1",
+      "S-ed7d82-0002321-3",
+      "S-ed7d82-0002321-5"
+    ],
+    "payload_hashes": [
+      "b11228a90c9cff6264d51b34c1bd9427175f258b04268926cccc709a3466647a"
+    ],
+    "protocol": "telnet",
+    "raw_locators": [
+      {
+        "event_id": "S-ed7d82-0002321-1",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 9720
+      },
+      {
+        "event_id": "S-ed7d82-0002321-3",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 7547
+      },
+      {
+        "event_id": "S-ed7d82-0002321-5",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 8224
+      }
+    ],
+    "source_ip": "198.51.100.160"
+  },
+  {
+    "actions": [
+      "client_banner",
+      "command",
+      "disconnect"
+    ],
+    "commands": [
+      "uname -a && id"
+    ],
+    "connection_id": "conn-1c9e920bc474",
+    "event_ids": [
+      "S-ed7d82-0002532-2",
+      "S-ed7d82-0002532-4",
+      "S-ed7d82-0002532-6"
+    ],
+    "payload_hashes": [],
+    "protocol": "ssh",
+    "raw_locators": [
+      {
+        "event_id": "S-ed7d82-0002532-2",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 11562
+      },
+      {
+        "event_id": "S-ed7d82-0002532-4",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 10134
+      },
+      {
+        "event_id": "S-ed7d82-0002532-6",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 11473
+      }
+    ],
+    "source_ip": "198.51.100.87"
+  },
+  {
+    "actions": [
+      "client_banner",
+      "command",
+      "disconnect"
+    ],
+    "commands": [
+      "uname -a && id"
+    ],
+    "connection_id": "conn-a0979a75d9f7",
+    "event_ids": [
+      "S-ed7d82-0003587-2",
+      "S-ed7d82-0003587-4",
+      "S-ed7d82-0003587-6"
+    ],
+    "payload_hashes": [],
+    "protocol": "mqtt",
+    "raw_locators": [
+      {
+        "event_id": "S-ed7d82-0003587-2",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 10279
+      },
+      {
+        "event_id": "S-ed7d82-0003587-4",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 13383
+      },
+      {
+        "event_id": "S-ed7d82-0003587-6",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 12000
+      }
+    ],
+    "source_ip": "198.51.100.160"
+  },
+  {
+    "actions": [
+      "client_banner",
+      "command",
+      "disconnect"
+    ],
+    "commands": [
+      "uname -a && id"
+    ],
+    "connection_id": "conn-4efb75ce273c",
+    "event_ids": [
+      "S-ed7d82-0002954-2",
+      "S-ed7d82-0002954-4",
+      "S-ed7d82-0002954-6"
+    ],
+    "payload_hashes": [],
+    "protocol": "http",
+    "raw_locators": [
+      {
+        "event_id": "S-ed7d82-0002954-2",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 10853
+      },
+      {
+        "event_id": "S-ed7d82-0002954-4",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 10904
+      },
+      {
+        "event_id": "S-ed7d82-0002954-6",
+        "file": "replay/raw/honeypot-replay.jsonl",
+        "line": 14108
+      }
+    ],
+    "source_ip": "198.51.100.160"
+  }
+]
