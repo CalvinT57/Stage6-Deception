@@ -1,0 +1,27 @@
+title: Honeypot Successful Authentication Followed by Payload Activity
+id: 0f4c96d8-2f33-4f29-b15a-62e13e9184cb
+status: experimental
+description: Detects successful authentication activity in the Stage 6 honeypot dataset that may precede command execution or payload retrieval.
+author: Calvin Trammell
+date: 2026-08-03
+logsource:
+  category: network_connection
+  product: linux
+detection:
+  selection:
+    action: auth_success
+  condition: selection
+fields:
+  - sensor_time
+  - source_ip
+  - protocol
+  - connection_id
+  - username
+  - credential_fingerprint
+falsepositives:
+  - Authorized honeypot testing
+  - Controlled validation traffic
+level: high
+tags:
+  - attack.initial-access
+  - attack.t1110

@@ -1,0 +1,1 @@
+alert tcp any any -> any any (msg:"STAGE6 Honeypot Payload Download Activity"; flow:to_server,established; content:"payload_download"; nocase; sid:6000001; rev:1;)
