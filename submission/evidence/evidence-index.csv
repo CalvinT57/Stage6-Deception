@@ -1,0 +1,11 @@
+Artifact,Source,Description
+replay/raw/honeypot-replay.jsonl,Raw Replay,Original sealed replay
+replay/derived/normalized-events.jsonl,Pipeline,Normalized replay output
+reports/analysis-summary.json,Analysis,Summary statistics
+reports/credential-analysis.json,Analysis,Credential findings
+reports/infrastructure-clusters.json,Analysis,Infrastructure clustering
+reports/payload-hashes.json,Analysis,Payload hashes
+reports/command-session-analysis.json,Analysis,Command level sessions
+submission/stix-bundle.json,Submission,STIX 2.1 export
+submission/detections/sigma/honeypot-auth-success.yml,Detection,Sigma rule
+submission/detections/suricata/honeypot-payload-download.rules,Detection,Suricata rule

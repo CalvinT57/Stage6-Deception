@@ -1,0 +1,9 @@
+{
+  "project": "Stage 6 Deception",
+  "python": "3.12",
+  "tests_passed": 41,
+  "normalized_events": 250000,
+  "reports": 5,
+  "stix": "submission/stix-bundle.json",
+  "status": "complete"
+}
